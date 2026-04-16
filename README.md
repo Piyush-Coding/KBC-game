@@ -1,5 +1,4 @@
 # KBC-game
-Simple KBC game in python
 🚀 Just built a simple KBC (Kaun Banega Crorepati) game using Python!
 
 In this project, I applied core programming concepts like loops, conditionals, and user input handling. I also focused on making the game interactive and engaging. 🎯
